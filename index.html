@@ -545,7 +545,7 @@
     }
     body {
       background-color: #080908;
-      background-image: linear-gradient(rgba(5, 6, 5, .82), rgba(5, 6, 5, .92)), url("skinny-background.png");
+      background-image: linear-gradient(180deg, rgba(5, 6, 5, .57), rgba(5, 6, 5, .73) 52%, rgba(5, 6, 5, .86)), url("skinny-background.png");
       background-position: center, center;
       background-size: cover, cover;
       background-attachment: fixed, fixed;
@@ -561,7 +561,7 @@
     .styles { padding-top: 15px; }
     .styles-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       border-top: 1px solid var(--line);
       border-left: 1px solid var(--line);
     }
@@ -571,10 +571,10 @@
       padding: 23px 24px;
       border-right: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
-      background: rgba(8, 9, 8, .42);
+      background: linear-gradient(145deg, rgba(12, 13, 11, .82), rgba(8, 9, 8, .58));
       transition: background .25s ease, transform .25s ease;
     }
-    .style-card:hover { background: rgba(227, 242, 26, .09); transform: translateY(-3px); }
+    .style-card:hover { background: linear-gradient(145deg, rgba(227, 242, 26, .14), rgba(8, 9, 8, .78)); transform: translateY(-3px); }
     .style-card span { color: var(--orange); font: 500 11px var(--display); }
     .style-card h3 { margin: 20px 0 7px; font: 600 18px var(--display); letter-spacing: -.04em; }
     .style-card p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.65; }
@@ -588,6 +588,9 @@
       transition: transform .2s ease;
     }
     .style-card:hover::after { transform: translate(3px, -3px); }
+    @media (max-width: 1000px) {
+      .styles-grid { grid-template-columns: repeat(3, 1fr); }
+    }
     @media (max-width: 680px) {
       .styles-grid { grid-template-columns: repeat(2, 1fr); }
       .style-card { min-height: 148px; padding: 18px 14px; }
@@ -647,7 +650,7 @@
       <div>
         <h2>Tu historia merece algo <em>único.</em></h2>
         <div class="intro-copy">
-          <div class="intro-stamp" aria-hidden="true">SKINNY<br><span>✳</span><br>TATTO</div>
+          <div class="intro-stamp" aria-hidden="true">SKINNY<br><span>✳</span><br>TATTOO</div>
           <p>No se trata solo de tinta. Se trata de entender qué quieres contar y transformarlo en un diseño con intención. Cada pieza empieza escuchándote; el resultado es solo tuyo.</p>
         </div>
       </div>
@@ -694,10 +697,16 @@
       <div class="styles-grid reveal">
         <a class="style-card" href="#contacto"><span>01 / DELICADO</span><h3>Línea fina</h3><p>Trazos sutiles, detalles limpios y diseños ligeros.</p></a>
         <a class="style-card" href="#contacto"><span>02 / CONTRASTE</span><h3>Blackwork</h3><p>Negros intensos y formas que dejan huella.</p></a>
-        <a class="style-card" href="#contacto"><span>03 / DETALLE</span><h3>Realismo</h3><p>Retratos e imágenes con profundidad y carácter.</p></a>
+        <a class="style-card" href="#contacto"><span>03 / DETALLE</span><h3>Realismo</h3><p>Retratos e imágenes con profundidad y detalle.</p></a>
         <a class="style-card" href="#contacto"><span>04 / CLÁSICO</span><h3>Tradicional</h3><p>Líneas firmes y color con espíritu atemporal.</p></a>
         <a class="style-card" href="#contacto"><span>05 / PERSONAL</span><h3>Lettering</h3><p>Palabras y frases que significan algo para ti.</p></a>
         <a class="style-card" href="#contacto"><span>06 / TUYO</span><h3>Diseño personalizado</h3><p>Una pieza original creada desde cero contigo.</p></a>
+        <a class="style-card" href="#contacto"><span>07 / ORNAMENTO</span><h3>Ornamental</h3><p>Composiciones elegantes inspiradas en formas y patrones.</p></a>
+        <a class="style-card" href="#contacto"><span>08 / PRECISIÓN</span><h3>Geométrico</h3><p>Simetría, líneas y figuras con equilibrio visual.</p></a>
+        <a class="style-card" href="#contacto"><span>09 / NATURALEZA</span><h3>Botánico</h3><p>Flores, hojas y elementos naturales llenos de vida.</p></a>
+        <a class="style-card" href="#contacto"><span>10 / COLOR</span><h3>Neo-tradicional</h3><p>Color expresivo, contornos definidos y motivos clásicos.</p></a>
+        <a class="style-card" href="#contacto"><span>11 / INSPIRACIÓN</span><h3>Japonés</h3><p>Símbolos y composiciones con una estética icónica.</p></a>
+        <a class="style-card" href="#contacto"><span>12 / MINIMAL</span><h3>Minimalista</h3><p>Una idea poderosa en su forma más sencilla.</p></a>
       </div>
     </section>
 
